@@ -1,0 +1,25 @@
+2026-12-12 10:30:00,050 INFO [payment-webhook-svc] (deploy) Starting deployment release=v2.4.1 commit=9a4f21c environment=Staging
+2026-12-12 10:30:00,410 INFO [payment-webhook-svc] (config) Loading configuration from environment variables
+2026-12-12 10:30:00,622 WARNING [payment-webhook-svc] (config) Optional variable LOG_FORMAT not set, defaulting to json
+2026-12-12 10:30:00,810 ERROR [payment-webhook-svc] (config) Configuration validation failed: missing required environment variable STRIPE_WEBHOOK_SECRET
+2026-12-12 10:30:00,810 ERROR [payment-webhook-svc] (config) Configuration validation failed: missing required environment variable STRIPE_WEBHOOK_SECRET
+2026-12-12 10:30:00,810 ERROR [payment-webhook-svc] (config) Configuration validation failed: missing required environment variable STRIPE_WEBHOOK_SECRET
+2026-12-12 10:30:00,905 CRITICAL [payment-webhook-svc] (startup) Service startup failed due to invalid deployment configuration (exit_code=1)
+2026-12-12 10:30:05,120 INFO [payment-webhook-svc] (kubelet) Container restart attempt=2 release=v2.4.1
+2026-12-12 10:30:05,400 INFO [payment-webhook-svc] (config) Loading configuration from environment variables
+2026-12-12 10:30:05,540 ERROR [payment-webhook-svc] (config) Configuration validation failed: missing required environment variable STRIPE_WEBHOOK_SECRET
+2026-12-12 10:30:05,612 CRITICAL [payment-webhook-svc] (startup) Service startup failed due to invalid deployment configuration (exit_code=1)
+2026-12-12 10:30:10,120 INFO [payment-webhook-svc] (kubelet) Container restart attempt=3 release=v2.4.1
+2026-12-12 10:30:10,410 INFO [payment-webhook-svc] (config) Loading configuration from environment variables
+2026-12-12 10:30:10,550 ERROR [payment-webhook-svc] (config) Configuration validation failed: missing required environment variable STRIPE_WEBHOOK_SECRET
+2026-12-12 10:30:10,620 CRITICAL [payment-webhook-svc] (startup) Service startup failed due to invalid deployment configuration (exit_code=1)
+2026-12-12 10:30:15,210 ERROR [payment-webhook-svc] (kubelet) Readiness probe failed: HTTP 503 connection refused on :8080/healthz
+2026-12-12 10:30:16,210 ERROR [payment-webhook-svc] (kubelet) Readiness probe failed: HTTP 503 connection refused on :8080/healthz
+2026-12-12 10:30:17,210 ERROR [payment-webhook-svc] (kubelet) Readiness probe failed: HTTP 503 connection refused on :8080/healthz
+2026-12-12 10:30:18,210 ERROR [payment-webhook-svc] (kubelet) Readiness probe failed: HTTP 503 connection refused on :8080/healthz
+2026-12-12 10:30:20,400 CRITICAL [payment-webhook-svc] (kubelet) Pod payment-webhook-svc-7d9c4b entered CrashLoopBackOff after repeated startup failures
+2026-12-12 10:30:25,400 CRITICAL [payment-webhook-svc] (kubelet) Pod payment-webhook-svc-7d9c4b entered CrashLoopBackOff after repeated startup failures
+2026-12-12 10:30:30,400 CRITICAL [payment-webhook-svc] (kubelet) Pod payment-webhook-svc-7d9c4b entered CrashLoopBackOff after repeated startup failures
+2026-12-12 10:30:35,120 INFO [payment-webhook-svc] (kubelet) Container restart attempt=4 release=v2.4.1
+2026-12-12 10:30:35,540 ERROR [payment-webhook-svc] (config) Configuration validation failed: missing required environment variable STRIPE_WEBHOOK_SECRET
+2026-12-12 10:30:35,612 CRITICAL [payment-webhook-svc] (startup) Service startup failed due to invalid deployment configuration (exit_code=1)

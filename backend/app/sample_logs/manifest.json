@@ -1,0 +1,57 @@
+[
+  {
+    "id": "db-pool-exhaustion",
+    "filename": "01_db_connection_pool_exhaustion.log",
+    "title": "Database Connection Pool Exhaustion",
+    "service_name": "checkout-api",
+    "environment": "Production",
+    "expected_severity": "critical",
+    "planted_root_cause": "Database connection pool exhaustion",
+    "expected_keywords": ["database", "connection pool", "exhaustion"],
+    "description": "Slow SQL queries saturate the PostgreSQL connection pool, triggering acquisition timeouts and cascading HTTP 500 failures."
+  },
+  {
+    "id": "nginx-upstream-failure",
+    "filename": "02_nginx_upstream_failure.log",
+    "title": "Nginx Upstream Service Failure",
+    "service_name": "edge-gateway",
+    "environment": "Production",
+    "expected_severity": "critical",
+    "planted_root_cause": "Unavailable upstream service",
+    "expected_keywords": ["upstream", "nginx", "connection refused", "502"],
+    "description": "Reverse proxy loses connectivity to backend upstream workers, generating 111 Connection Refused and 502 Bad Gateway errors."
+  },
+  {
+    "id": "python-app-exception",
+    "filename": "03_python_app_exception.log",
+    "title": "Python Application Exception",
+    "service_name": "billing-worker",
+    "environment": "Production",
+    "expected_severity": "error",
+    "planted_root_cause": "Unhandled application code exception",
+    "expected_keywords": ["exception", "traceback", "keyerror", "application"],
+    "description": "Unhandled Python KeyError tracebacks in invoice calculation cause repeated HTTP 500 responses after a payload change."
+  },
+  {
+    "id": "api-rate-limiting",
+    "filename": "04_api_rate_limiting.log",
+    "title": "API Rate Limiting Surge",
+    "service_name": "notification-dispatcher",
+    "environment": "Production",
+    "expected_severity": "error",
+    "planted_root_cause": "API rate limit exceeded",
+    "expected_keywords": ["rate limit", "429", "too many requests", "throttl"],
+    "description": "High outbound request burst hits downstream HTTP 429 rate limits, compounded by aggressive client retries."
+  },
+  {
+    "id": "deployment-config-failure",
+    "filename": "05_deployment_config_failure.log",
+    "title": "Deployment Configuration Failure",
+    "service_name": "payment-webhook-svc",
+    "environment": "Staging",
+    "expected_severity": "critical",
+    "planted_root_cause": "Invalid deployment configuration",
+    "expected_keywords": ["configuration", "env", "startup", "deployment"],
+    "description": "New release v2.4.1 fails to boot because required environment secret STRIPE_WEBHOOK_SECRET is missing."
+  }
+]

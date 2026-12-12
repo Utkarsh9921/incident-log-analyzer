@@ -1,0 +1,46 @@
+2026-12-12 10:12:00,110 INFO [billing-worker] (scheduler) Starting invoice generation batch job_id=job-9041
+2026-12-12 10:12:01,210 INFO [billing-worker] (invoice) Generated invoice for customer=cust-1040 total=149.00
+2026-12-12 10:12:02,320 INFO [billing-worker] (invoice) Generated invoice for customer=cust-1042 total=149.00
+2026-12-12 10:12:03,410 INFO [billing-worker] (invoice) Generated invoice for customer=cust-1043 total=149.00
+2026-12-12 10:12:04,110 INFO [billing-worker] (invoice) Generated invoice for customer=cust-1044 total=149.00
+2026-12-12 10:12:05,814 ERROR [billing-worker] (invoice) Unhandled exception while processing invoice req-id=req-44101
+Traceback (most recent call last):
+  File "/app/billing/invoice_calculator.py", line 84, in calculate_line_items
+    discount = payload["pricing"]["discount_tier"]
+KeyError: 'discount_tier'
+2026-12-12 10:12:06,102 ERROR [billing-worker] (http-handler) Request failed status=500 req-id=req-44101 path=/api/v1/invoices
+2026-12-12 10:12:07,201 ERROR [billing-worker] (invoice) Unhandled exception while processing invoice req-id=req-44102
+Traceback (most recent call last):
+  File "/app/billing/invoice_calculator.py", line 84, in calculate_line_items
+    discount = payload["pricing"]["discount_tier"]
+KeyError: 'discount_tier'
+2026-12-12 10:12:07,502 ERROR [billing-worker] (http-handler) Request failed status=500 req-id=req-44102 path=/api/v1/invoices
+2026-12-12 10:12:08,440 ERROR [billing-worker] (invoice) Unhandled exception while processing invoice req-id=req-44105
+Traceback (most recent call last):
+  File "/app/billing/invoice_calculator.py", line 84, in calculate_line_items
+    discount = payload["pricing"]["discount_tier"]
+KeyError: 'discount_tier'
+2026-12-12 10:12:08,900 ERROR [billing-worker] (http-handler) Request failed status=500 req-id=req-44105 path=/api/v1/invoices
+2026-12-12 10:12:08,900 ERROR [billing-worker] (http-handler) Request failed status=500 req-id=req-44105 path=/api/v1/invoices
+2026-12-12 10:12:09,900 ERROR [billing-worker] (http-handler) Request failed status=500 req-id=req-44106 path=/api/v1/invoices
+2026-12-12 10:12:11,115 ERROR [billing-worker] (invoice) Unhandled exception while processing invoice req-id=req-44109
+Traceback (most recent call last):
+  File "/app/billing/invoice_calculator.py", line 84, in calculate_line_items
+    discount = payload["pricing"]["discount_tier"]
+KeyError: 'discount_tier'
+2026-12-12 10:12:11,600 ERROR [billing-worker] (http-handler) Request failed status=500 req-id=req-44109 path=/api/v1/invoices
+2026-12-12 10:12:12,004 WARNING [billing-worker] (retry) Invoice job req-id=req-44109 moved to dead-letter queue after 3 failed attempts
+2026-12-12 10:12:13,100 WARNING [billing-worker] (retry) Invoice job req-id=req-44110 moved to dead-letter queue after 3 failed attempts
+2026-12-12 10:12:14,772 ERROR [billing-worker] (invoice) Unhandled exception while processing invoice req-id=req-44114
+Traceback (most recent call last):
+  File "/app/billing/invoice_calculator.py", line 84, in calculate_line_items
+    discount = payload["pricing"]["discount_tier"]
+KeyError: 'discount_tier'
+2026-12-12 10:12:15,101 ERROR [billing-worker] (http-handler) Request failed status=500 req-id=req-44114 path=/api/v1/invoices
+2026-12-12 10:12:16,200 ERROR [billing-worker] (invoice) Unhandled exception while processing invoice req-id=req-44118
+Traceback (most recent call last):
+  File "/app/billing/invoice_calculator.py", line 84, in calculate_line_items
+    discount = payload["pricing"]["discount_tier"]
+KeyError: 'discount_tier'
+2026-12-12 10:12:16,510 ERROR [billing-worker] (http-handler) Request failed status=500 req-id=req-44118 path=/api/v1/invoices
+2026-12-12 10:12:20,500 INFO [billing-worker] (invoice) Generated invoice for customer=cust-1088 total=89.50

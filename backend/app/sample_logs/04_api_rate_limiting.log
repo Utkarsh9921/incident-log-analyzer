@@ -1,0 +1,29 @@
+2026-12-12 10:20:01,005 INFO [notification-dispatcher] (worker) Dispatching campaign batch size=4500 rps=120
+2026-12-12 10:20:02,110 INFO [notification-dispatcher] (worker) Dispatching campaign batch size=4500 rps=180
+2026-12-12 10:20:03,400 INFO [notification-dispatcher] (gateway-client) Outbound request volume climbed to 480 req/s (threshold=300 req/s)
+2026-12-12 10:20:04,210 INFO [notification-dispatcher] (gateway-client) Outbound request volume climbed to 520 req/s (threshold=300 req/s)
+2026-12-12 10:20:05,112 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77001 retry_after=2s
+2026-12-12 10:20:05,210 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77002 retry_after=2s
+2026-12-12 10:20:05,210 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77002 retry_after=2s
+2026-12-12 10:20:05,340 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77003 retry_after=2s
+2026-12-12 10:20:05,490 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77004 retry_after=2s
+2026-12-12 10:20:05,610 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77005 retry_after=2s
+2026-12-12 10:20:05,890 WARNING [notification-dispatcher] (retry-client) Retrying failed request req-id=req-77001 attempt=1/5 backoff=100ms
+2026-12-12 10:20:06,010 WARNING [notification-dispatcher] (retry-client) Retrying failed request req-id=req-77002 attempt=1/5 backoff=100ms
+2026-12-12 10:20:06,120 WARNING [notification-dispatcher] (retry-client) Retrying failed request req-id=req-77003 attempt=1/5 backoff=100ms
+2026-12-12 10:20:06,205 WARNING [notification-dispatcher] (retry-client) Retrying failed request req-id=req-77004 attempt=1/5 backoff=100ms
+2026-12-12 10:20:06,350 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77015 retry_after=5s
+2026-12-12 10:20:06,520 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77016 retry_after=5s
+2026-12-12 10:20:06,770 WARNING [notification-dispatcher] (gateway-client) Downstream API returned HTTP 429 Too Many Requests req-id=req-77019 retry_after=5s
+2026-12-12 10:20:07,112 ERROR [notification-dispatcher] (gateway-client) API rate limit exceeded: quota exhausted for tenant=enterprise-mailer status=429
+2026-12-12 10:20:07,310 ERROR [notification-dispatcher] (gateway-client) API rate limit exceeded: quota exhausted for tenant=enterprise-mailer status=429
+2026-12-12 10:20:07,510 ERROR [notification-dispatcher] (retry-client) Retry storm detected: outbound queue grew to 1240 pending retries while rate limited
+2026-12-12 10:20:07,810 ERROR [notification-dispatcher] (retry-client) Retry storm detected: outbound queue grew to 1580 pending retries while rate limited
+2026-12-12 10:20:08,001 ERROR [notification-dispatcher] (gateway-client) API rate limit exceeded: quota exhausted for tenant=enterprise-mailer status=429
+2026-12-12 10:20:08,210 ERROR [notification-dispatcher] (gateway-client) API rate limit exceeded: quota exhausted for tenant=enterprise-mailer status=429
+2026-12-12 10:20:08,450 ERROR [notification-dispatcher] (worker) Dropping notification req-id=req-77001 after 5 failed retries due to HTTP 429 rate limiting
+2026-12-12 10:20:08,710 ERROR [notification-dispatcher] (worker) Dropping notification req-id=req-77002 after 5 failed retries due to HTTP 429 rate limiting
+2026-12-12 10:20:08,950 ERROR [notification-dispatcher] (worker) Dropping notification req-id=req-77003 after 5 failed retries due to HTTP 429 rate limiting
+2026-12-12 10:20:09,110 ERROR [notification-dispatcher] (worker) Dropping notification req-id=req-77004 after 5 failed retries due to HTTP 429 rate limiting
+2026-12-12 10:20:25,000 INFO [notification-dispatcher] (rate-limiter) Token bucket throttled outbound worker concurrency to 80 req/s
+2026-12-12 10:20:32,400 INFO [notification-dispatcher] (gateway-client) Outbound delivery recovered: 200 OK rate=99.4%

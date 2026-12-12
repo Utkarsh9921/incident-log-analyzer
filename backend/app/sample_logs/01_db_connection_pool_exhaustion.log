@@ -1,0 +1,45 @@
+2026-12-12 09:58:01,102 INFO [checkout-api] (health) Healthcheck passed: db_pool_active=4/20 latency=11ms
+2026-12-12 09:58:05,110 INFO [checkout-api] (orders) Processed order req-id=req-881201 duration=42ms status=200
+2026-12-12 09:58:09,214 INFO [checkout-api] (orders) Processed order req-id=req-881202 duration=39ms status=200
+2026-12-12 09:58:14,330 INFO [checkout-api] (orders) Processed order req-id=req-881203 duration=45ms status=200
+2026-12-12 09:58:18,440 INFO [checkout-api] (health) Healthcheck passed: db_pool_active=5/20 latency=12ms
+2026-12-12 09:58:30,012 WARNING [checkout-api] (db-client) Slow query detected: SELECT * FROM order_items WHERE customer_id=94120 duration=1840ms
+2026-12-12 09:58:31,115 WARNING [checkout-api] (db-client) Slow query detected: SELECT * FROM order_items WHERE customer_id=94881 duration=2150ms
+2026-12-12 09:58:32,410 WARNING [checkout-api] (db-client) Slow query detected: SELECT * FROM order_items WHERE customer_id=94912 duration=2380ms
+2026-12-12 09:58:33,890 WARNING [checkout-api] (db-client) Slow query detected: SELECT * FROM order_items WHERE customer_id=95011 duration=2910ms
+2026-12-12 09:58:35,500 WARNING [checkout-api] (db-pool) Connection pool utilization at 85% (17/20 active connections)
+2026-12-12 09:58:35,500 WARNING [checkout-api] (db-pool) Connection pool utilization at 85% (17/20 active connections)
+2026-12-12 09:58:35,500 WARNING [checkout-api] (db-pool) Connection pool utilization at 85% (17/20 active connections)
+2026-12-12 09:58:40,210 WARNING [checkout-api] (db-client) Slow query detected: SELECT * FROM order_items WHERE customer_id=10294 duration=3420ms
+2026-12-12 09:58:44,881 ERROR [checkout-api] (db-pool) Timeout waiting for database connection from QueuePool limit=20 req-id=req-881240 duration=5002ms
+2026-12-12 09:58:45,104 ERROR [checkout-api] (db-pool) Timeout waiting for database connection from QueuePool limit=20 req-id=req-881241 duration=5004ms
+2026-12-12 09:58:45,450 ERROR [checkout-api] (db-pool) Timeout waiting for database connection from QueuePool limit=20 req-id=req-881242 duration=5001ms
+2026-12-12 09:58:45,890 ERROR [checkout-api] (db-pool) Timeout waiting for database connection from QueuePool limit=20 req-id=req-881243 duration=5006ms
+2026-12-12 09:58:46,019 ERROR [checkout-api] (http-handler) POST /api/v1/checkout failed status=500 req-id=req-881240 error=PoolTimeoutError
+2026-12-12 09:58:46,450 ERROR [checkout-api] (db-pool) Timeout waiting for database connection from QueuePool limit=20 req-id=req-881244 duration=5003ms
+2026-12-12 09:58:46,812 ERROR [checkout-api] (http-handler) POST /api/v1/checkout failed status=500 req-id=req-881241 error=PoolTimeoutError
+2026-12-12 09:58:47,120 ERROR [checkout-api] (http-handler) POST /api/v1/checkout failed status=500 req-id=req-881242 error=PoolTimeoutError
+2026-12-12 09:58:47,550 ERROR [checkout-api] (http-handler) POST /api/v1/checkout failed status=500 req-id=req-881243 error=PoolTimeoutError
+2026-12-12 09:58:48,005 CRITICAL [checkout-api] (db-pool) Database connection pool exhausted: 20/20 connections active, 34 requests queued
+2026-12-12 09:58:48,005 CRITICAL [checkout-api] (db-pool) Database connection pool exhausted: 20/20 connections active, 34 requests queued
+2026-12-12 09:58:48,005 CRITICAL [checkout-api] (db-pool) Database connection pool exhausted: 20/20 connections active, 34 requests queued
+2026-12-12 09:58:49,112 ERROR [checkout-api] (db-pool) Timeout waiting for database connection from QueuePool limit=20 req-id=req-881249 duration=5008ms
+2026-12-12 09:58:49,540 ERROR [checkout-api] (db-pool) Timeout waiting for database connection from QueuePool limit=20 req-id=req-881250 duration=5011ms
+2026-12-12 09:58:50,118 ERROR [checkout-api] (http-handler) POST /api/v1/checkout failed status=500 req-id=req-881249 error=PoolTimeoutError
+2026-12-12 09:58:50,512 ERROR [checkout-api] (http-handler) POST /api/v1/checkout failed status=500 req-id=req-881250 error=PoolTimeoutError
+2026-12-12 09:58:51,100 ERROR [checkout-api] (db-pool) Could not obtain connection from postgres-primary:5432 after 5000ms req-id=req-881255
+2026-12-12 09:58:51,510 ERROR [checkout-api] (db-pool) Could not obtain connection from postgres-primary:5432 after 5000ms req-id=req-881256
+2026-12-12 09:58:51,920 ERROR [checkout-api] (db-pool) Could not obtain connection from postgres-primary:5432 after 5000ms req-id=req-881257
+2026-12-12 09:58:52,410 ERROR [checkout-api] (db-pool) Could not obtain connection from postgres-primary:5432 after 5000ms req-id=req-881258
+2026-12-12 09:58:52,880 ERROR [checkout-api] (db-pool) Could not obtain connection from postgres-primary:5432 after 5000ms req-id=req-881259
+2026-12-12 09:58:53,880 CRITICAL [checkout-api] (db-pool) Database connection pool exhausted: 20/20 connections active, 48 requests queued
+2026-12-12 09:58:54,210 CRITICAL [checkout-api] (db-pool) Database connection pool exhausted: 20/20 connections active, 52 requests queued
+2026-12-12 09:58:55,001 ERROR [checkout-api] (http-handler) GET /api/v1/cart failed status=503 req-id=req-881260 error=ServiceUnavailableError
+2026-12-12 09:58:55,410 ERROR [checkout-api] (http-handler) GET /api/v1/cart failed status=503 req-id=req-881261 error=ServiceUnavailableError
+2026-12-12 09:58:55,890 ERROR [checkout-api] (http-handler) GET /api/v1/cart failed status=503 req-id=req-881262 error=ServiceUnavailableError
+2026-12-12 09:58:56,220 ERROR [checkout-api] (http-handler) GET /api/v1/cart failed status=503 req-id=req-881263 error=ServiceUnavailableError
+2026-12-12 09:59:10,400 WARNING [checkout-api] (db-pool) Terminating idle-in-transaction queries older than 30s
+2026-12-12 09:59:25,110 INFO [checkout-api] (db-pool) Connection pool utilization dropped to 45% (9/20 active connections)
+2026-12-12 09:59:30,004 INFO [checkout-api] (health) Healthcheck passed: db_pool_active=6/20 latency=18ms
+2026-12-12 09:59:35,100 INFO [checkout-api] (orders) Processed order req-id=req-881301 duration=41ms status=200
+2026-12-12 09:59:40,220 INFO [checkout-api] (orders) Processed order req-id=req-881302 duration=38ms status=200
